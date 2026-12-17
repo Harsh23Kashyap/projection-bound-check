@@ -1,0 +1,14 @@
+{
+  "BOUND_AUDIT_PROTOCOL.md": "a72c113c5aa08f49399b66a4f6a4360aba0335e60f84244f7ea68ec610ad9f5d",
+  "DERIVATION.md": "0bc288c269db5dbe072c134407e4fd664c9f872a6aa60383b6e29ae8975377f8",
+  "research/check_bound_audit.py": "5cb0c30f6f072e70d7c9ab0c5c1abaa79ba0f231fe37fa0a43b0ba927172de61",
+  "research/check_calculator.mjs": "47a3a70c7ded5df15e573ed1868bd81898bb6a3c597bf482167d3110dd5c508f",
+  "research/check_source_example.py": "b3bf4f5e1f51383455727035e755822f5bea1e1519ccf0a934f8707f1759540f",
+  "research/collect_bound_audit.py": "b9d6c69d2164fd421720c263ed35e51917f4c46afc462834d7c4fbcb11707b5e",
+  "results/bound-first/analytic-witness.json": "5add15410391132f9df7e29dcc67957b5b8f4c554572bc0d639cea278c48aa38",
+  "results/bound-first/cases.csv": "543fda7a30d43e3cf33faf623ba43a0118ca72f69894a9c116bd61840b4576ca",
+  "results/bound-first/cases.csv.gz": "203337187bd728c0ddb1ac2f29e71d9e75ed6007997649a9dd00497db403ed1a",
+  "results/bound-first/summary.json": "9f4f343b8e351ef0a4f0ba1db9559ad712d4bcccd80cf305dee0ac36e299a560",
+  "results/bound-independent-check.json": "a2d143a4ba470f1aa4da4fd750ee98e09c012e17626afc7c4577a39e2c436fcf",
+  "site/exact.mjs": "27428d8c892e5edebc0d2dac72cc082057833942b5253511d82b1bd87b05d514"
+}

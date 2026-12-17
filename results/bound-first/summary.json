@@ -1,0 +1,30 @@
+{
+  "registered_cases": 316875,
+  "completed_cases": 316875,
+  "positive_original_bound": 7816,
+  "original_positive_bound_violations": 1616,
+  "theorem_a1_violations": 0,
+  "direct_bound_violations": 0,
+  "minimum_a1_slack": "0",
+  "minimum_direct_slack": "0",
+  "by_mass": {
+    "1/4": {
+      "cases": 105625,
+      "positive_original": 3004,
+      "original_violations": 624
+    },
+    "1/2": {
+      "cases": 105625,
+      "positive_original": 1808,
+      "original_violations": 368
+    },
+    "3/4": {
+      "cases": 105625,
+      "positive_original": 3004,
+      "original_violations": 624
+    }
+  },
+  "cases_sha256": "543fda7a30d43e3cf33faf623ba43a0118ca72f69894a9c116bd61840b4576ca",
+  "elapsed_seconds": 10.992215542006306,
+  "scope": "Exact finite grid and analytic normalization witness, not a new general learning algorithm, population experiment or critique of unrelated main theorems."
+}

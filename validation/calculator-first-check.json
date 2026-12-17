@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cases": 316875,
+  "positive_original_bound_violations": 1616,
+  "method": "Independent browser calculator using BigInt rational arithmetic, compared with every frozen Python row and first CSV hash",
+  "canonical_witness_checked": true
+}

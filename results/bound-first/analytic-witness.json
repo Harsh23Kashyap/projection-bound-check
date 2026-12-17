@@ -1,0 +1,26 @@
+{
+  "scope": "Analytic witness noticed during reading; not a blinded discovery",
+  "mass0": "1/2",
+  "truth": [
+    "0",
+    "1"
+  ],
+  "prediction": [
+    "0",
+    "1"
+  ],
+  "projection": [
+    "-1/10",
+    "1/10"
+  ],
+  "norm1": "1/10",
+  "tau": "1/1000",
+  "gain": "19/100",
+  "original_bound": "237/1250",
+  "actual_correlation": "1/10",
+  "square_mean": "1/100",
+  "direct_bound": "499/5000",
+  "half_bound": "237/2500",
+  "label_squared_loss": "81/100",
+  "theorem_a1_slack": "1/2500"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "rows_independently_reconstructed": 316875,
+  "original_positive_bound_violations": 1616,
+  "cases_sha256": "543fda7a30d43e3cf33faf623ba43a0118ca72f69894a9c116bd61840b4576ca",
+  "method": "Four-outcome-atom expansion, independent grid index decoding and polynomial gain; exact Fractions, without importing collector",
+  "scope": "Finite grid validation and stated quantitative corollary, not all paper theorems or external review"
+}
