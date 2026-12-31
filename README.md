@@ -1,5 +1,7 @@
 # Half Step
 
+[Study website](https://harsh23kashyap.github.io/projection-bound-check/)
+
 An exact two-point workbench for the conversion from a squared-loss guarantee to a correlation guarantee in *How Global Calibration Strengthens Multiaccuracy*, arXiv:2504.15206v2, Corollary A.2.
 
 The application lets you edit probabilities, predictors, projection values and the declared multiaccuracy tolerance; inspect all residual assumptions; compare the stated expression with actual correlation and the direct square-aware certificate; and export exact rational values with a personal note.
